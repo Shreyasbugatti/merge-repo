@@ -40,6 +40,17 @@ int main(){
             b.insert(x);
         }
 
-        cout<<b<<"\n";
+        cout<<"{ ";
+
+        for(auto it=b.begin();it!=b.end();it++){
+        
+            cout<<*it;
+
+            if(it!=prev(b.end())){
+
+                cout<<" | ";
+            }
+        }
+        cout<<" }";
     }
 }
